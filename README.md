@@ -1,17 +1,30 @@
-# Willem Berry
+[![Willem G. Berry · Software, private markets and history · Penn CS and UC Berkeley](banner.png)](https://willemberry.github.io/willemberry-ui.github.io/)
 
-I studied at UC Berkeley and worked in investment banking in London and New York. I’m now pursuing computer science at Penn. I’m interested in how financial institutions decide who gets a closer look.
+<p align="center">
+  <a href="https://willemberry.github.io/willemberry-ui.github.io/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://willemberry.github.io/willemberry-ui.github.io/#work"><strong>Interactive demo</strong></a> &nbsp; · &nbsp;
+  <a href="https://willemberry.github.io/willemberry-ui.github.io/#history"><strong>Research</strong></a>
+</p>
 
-### [MandateOS](https://github.com/willemberry/MandateOS)
+I studied at UC Berkeley and worked in investment banking in London and New York. Now I’m pursuing computer science at Penn. One question connects my work across those fields. **Who gets a closer look, and why?**
 
-I built MandateOS to help fund managers compare the terms of a fund with what investors say they’re looking for.
+## [MandateOS](https://github.com/willemberry/MandateOS)
 
-[Try the matching model](https://willemberry.github.io/willemberry-ui.github.io/#work) · [Read the scoring function](https://github.com/willemberry/MandateOS/blob/main/src/lib/fitEngine.js) · [See the tests](https://github.com/willemberry/MandateOS/blob/main/src/lib/fitEngine.test.js)
+I built MandateOS to help fund managers decide which investors to call first. The matching model shows how strategy, sectors, geography and check size contribute to each score.
 
-One design choice matters more than it might seem. If a fund accepts $2–8 million and an investor writes checks of $2–14 million, the same overlap covers the fund’s entire range and only half the investor’s. The model uses the investor’s range as its denominator. You can change it in the demo and see how that affects the score.
+[![Live build and test status](https://github.com/willemberry/MandateOS/actions/workflows/check.yml/badge.svg)](https://github.com/willemberry/MandateOS/actions/workflows/check.yml) &nbsp; [Scoring engine](https://github.com/willemberry/MandateOS/blob/main/src/lib/fitEngine.js) · [Regression tests](https://github.com/willemberry/MandateOS/blob/main/src/lib/fitEngine.test.js)
 
-### Research
+<details>
+<summary><strong>Why does the sample fund score 73 out of 100?</strong></summary>
 
-My Berkeley history thesis, [*Prestige, Pedigree, and Capital*](https://willemberry.github.io/willemberry-ui.github.io/#history), examined how the white-shoe investment bank acquired its reputation between 1912 and 1953.
+The fund accepts $2–8 million and the investor writes checks of $2–14 million. The overlap covers the fund’s entire range but only half the investor’s. I used the investor’s range as the denominator, so the fund earns 12.5 of the 25 check-size points.
 
-[Personal website](https://willemberry.github.io/willemberry-ui.github.io/)
+Strategy and geography add 45 points. One of two sectors matches, adding another 15. The model rounds 72.5 to 73. [Adjust the inputs](https://willemberry.github.io/willemberry-ui.github.io/#work) to see how the score changes.
+
+</details>
+
+## [Prestige, Pedigree, and Capital](https://willemberry.github.io/willemberry-ui.github.io/#history)
+
+*UC Berkeley · History thesis*
+
+How did an investment bank come to be known by the shoes its partners wore? My thesis examines how social background shaped the reputation of American investment banks between 1912 and 1953.
