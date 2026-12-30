@@ -12,10 +12,9 @@ I built EdgarDB to search SEC filings locally and trace financial figures back t
 
 MandateOS helps fund managers prioritize investors by strategy, sector, check size and geography.
 
-[**Try the ranking model**](https://willemberry.github.io/willemberry-ui.github.io/#work) · [Scoring function](https://github.com/willemberry/MandateOS/blob/main/src/lib/fitEngine.js) · [Regression tests](https://github.com/willemberry/MandateOS/blob/main/src/lib/fitEngine.test.js)
+[**Try the ranking model**](https://willemberry.github.io/willemberry-ui.github.io/ranking.html#work) · [Scoring function](https://github.com/willemberry/MandateOS/blob/main/src/lib/fitEngine.js) · [Regression tests](https://github.com/willemberry/MandateOS/blob/main/src/lib/fitEngine.test.js)
 
 ### Writing
 
-I wrote my [Berkeley history thesis](https://willemberry.github.io/willemberry-ui.github.io/#history) on the rise of the white-shoe investment bank. I’ve also written about playing cards with friends for *The Wall Street Journal*’s Future View.
-
-
+- [Character and Access: Reputation and Financial Opportunity in American Investment Banking, 1912–1953](https://willemberry.github.io/willemberry-ui.github.io/character-and-access.pdf) · UC Berkeley history thesis (PDF)
+- [What Will 2027 Bring? Students Make Their Predictions](https://www.wsj.com/opinion/what-will-2027-bring-students-make-their-predictions-0d952b81?mod=futureview_article_pos1) · *The Wall Street Journal*, Future View. I wrote about playing cards with friends.
