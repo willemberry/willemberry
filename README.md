@@ -8,6 +8,12 @@ I built EdgarDB to search SEC filings locally and trace financial figures back t
 
 [**Reproduce the benchmark**](https://github.com/willemberry/EdgarDB/blob/9388c863c237f18f056a7628e3ccf87686a825f6/docs/validation.md) · [Python tests](https://github.com/willemberry/EdgarDB/tree/9388c863c237f18f056a7628e3ccf87686a825f6/tests) (93% coverage)
 
+### [Atlas](https://github.com/willemberry/Atlas) · Python, JavaScript, Pyodide
+
+I built Atlas to plan my upcoming three-month backpacking trip across Africa, Southeast Asia, Central Asia and Europe. It models itinerary planning as a resource-constrained orienteering problem, using custom branch-and-bound and beam-search solvers to balance destinations, time windows and transportation budgets. An independent mixed-integer programming model matched the exact solver across all nine reference benchmarks.
+
+[**Try the interactive trip planner**](https://willemberry.github.io/Atlas/planner/) · [Research dashboard](https://willemberry.github.io/Atlas/demo/) · [Algorithms and complexity](https://github.com/willemberry/Atlas/blob/main/docs/algorithms.md)
+
 ### [MandateOS](https://github.com/willemberry/MandateOS) · React, JavaScript, Supabase
 
 MandateOS helps fund managers prioritize investors by strategy, sector, check size and geography.
