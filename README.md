@@ -1,6 +1,6 @@
 # Willem Berry
 
-I build software for private markets. I graduated from UC Berkeley in December 2026 and start a master’s in computer science at Penn in January 2027. Previously, I worked in investment banking in London and New York.
+I graduated from UC Berkeley in December 2026 and start a master’s in computer science at Penn in January 2027. Previously, I worked in investment banking in London and New York.
 
 ### [EdgarDB](https://github.com/willemberry/EdgarDB) · Python, SQLite
 
