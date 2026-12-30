@@ -14,4 +14,4 @@ In the demo, increasing the fund’s maximum check from $8M to $12M moves the en
 
 I wrote my [Berkeley history thesis](https://willemberry.github.io/willemberry-ui.github.io/#history) on the rise of the white-shoe investment bank. I’ve also written about playing cards with friends for *The Wall Street Journal*’s Future View.
 
-[Personal website](https://willemberry.github.io/willemberry-ui.github.io/)
+
